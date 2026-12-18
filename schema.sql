@@ -18,6 +18,6 @@ CREATE TABLE plats (
         restaurant_id INT,
         CHECK(temps_preparation >0),CHECK(nombre_commandes >=0),
         CONSTRAINT plats_restaurants_id
-        FOREIGN KEY (restaurant_id) REFERENCES restaurants(id) ON DELETE CASCADE
+        FOREIGN KEY (restaurant_id) REFERENCES restaurants(id) ON DELETE CASCADE NOT NULL
     );
 
